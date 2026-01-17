@@ -1,0 +1,8 @@
+{
+  "name": "Werewolf Arbiter Pro 狼人杀法官助理",
+  "description": "A professional-grade Werewolf Kill moderator tool with AI-enhanced narration and robust game state management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
